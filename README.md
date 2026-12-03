@@ -1,6 +1,6 @@
 # MCEN 1030 Vehicle Comparison Project
 
-Compares 30 vehicles across 10 brands (Ford, Chevrolet, Jeep, Toyota, Honda, Lexus, BMW, Mercedes-Benz, Audi, and Kia) grouped into Truck**, **SUV**, and **Sedan** categories using price, fuel economy (MPG), and recall data, scored on a 0–100 scale.
+Compares 30 vehicles across 10 brands (Ford, Chevrolet, Jeep, Toyota, Honda, Lexus, BMW, Mercedes-Benz, Audi, and Kia) grouped into **Truck**, **SUV**, and **Sedan** categories using price, fuel economy (MPG), and recall data, scored on a 0–100 scale.
 
 ## Where to Start
 - **`interactive_compare.ipynb`**: Main notebook that loads the 30-car dataset, runs scoring and plot generation, and provides the interactive comparison controls.
